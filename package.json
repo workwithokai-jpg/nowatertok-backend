@@ -1,0 +1,17 @@
+{
+  "name": "nowatertok-backend",
+  "version": "0.1.0",
+  "description": "Extraction API for NoWaterTok, wrapping yt-dlp",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "yt-dlp-exec": "^1.0.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
